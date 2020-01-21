@@ -1,32 +1,6 @@
-- https://Sli.do :
-	- Strenghts:
-		- Clean user interface
-		- Lot of features
-		- Has a mobile app version
-	- Weaknesses:
-		- Features are limited in free plan
-		- Other paying plans are really expensive
-                * Performance, work slowly
+## Comparatif
 
-- https://ahaslides.com
-	- Strenghts:
-		- Analyse of audience feedback
-		- Vocal Q&A feature
-		- Free unlimited Survey, Q&R, and quizz
-	- Weekneasses:
-		- Free plan allows only 7 spectators
-		- Paying plan allows few spectators too, unless the most expensive
-- https://eventee.co (application mobile)
-	- Strenghts:
-		- A lot of features compare to others
-		- User can customise the interface
-		- Offline mode
-	- Weaknesses:
-		- Need to use the mobile app, no browser version
-		- Compact interface, can be confusing
-		- Features are limited in free plan
-		- Other paying plans are really expensive
-
+![https://github.com/michael2509/masterpiece/blob/master/project-resources/benchmark/benchmark.png](Benchmark comparatif)
 
 ## Conclusion:
 
