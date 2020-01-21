@@ -1,6 +1,6 @@
 ## Comparatif
 
-![https://github.com/michael2509/masterpiece/blob/master/project-resources/benchmark/benchmark.png](Benchmark comparatif)
+![Benchmark comparatif](https://github.com/michael2509/masterpiece/blob/master/project-resources/benchmark/benchmark.png)
 
 ## Conclusion:
 
