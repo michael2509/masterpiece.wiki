@@ -1,5 +1,3 @@
-BENCHMARK
-
 - https://Sli.do :
 	- Strenghts:
 		- Clean user interface
