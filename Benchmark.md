@@ -6,7 +6,7 @@
 	- Weaknesses:
 		- Features are limited in free plan
 		- Other paying plans are really expensive
-                - Performance, work slowly
+                * Performance, work slowly
 
 - https://ahaslides.com
 	- Strenghts:
