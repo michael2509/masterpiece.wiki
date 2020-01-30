@@ -2,3 +2,6 @@
 * [Benchmark](https://github.com/michael2509/masterpiece/wiki/Benchmark)
 * [Features](https://github.com/michael2509/masterpiece/wiki/Features)
 * [Personas](https://github.com/michael2509/masterpiece/wiki/Personas)
+* [Wireframes](https://github.com/michael2509/masterpiece/wiki/Wireframes)
+    * [Création de compte](https://github.com/michael2509/masterpiece/wiki/Cr%C3%A9ation-de-compte)
+    * [Connexion](https://github.com/michael2509/masterpiece/wiki/Connexion)
