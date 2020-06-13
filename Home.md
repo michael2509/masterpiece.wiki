@@ -4,7 +4,7 @@
 
 ZenAsk est une application destinée à aider un animateur de réunion, de conférence, ou autre évênement, à interagir avec les participants, et d'aider les participants à interagir avec l'animateur.
 
-Avec cette application, Les participants disposent d'une interface leurs permettant d'envoyer leurs questions à l'animateur, de manière anonyme ou pas, ce qui est utile aux participant qui souhaite poser une question, mais qui ne veulent pas s'exposer.
+Avec cette application, Les participants disposent d'une interface leurs permettant d'envoyer leurs questions à l'animateur, de manière anonyme ou pas, ce qui est utile aux participant qui veulent poser des questions, mais qui ne souhaite pas s'exposer.
 
 L'animateur peux ensuite consulter les questions des participants, trié par pertinence, ce qui lui permettra de sélectionner et de répondre uniquement aux questions qui ont vraiment de l'intérêt.
 
