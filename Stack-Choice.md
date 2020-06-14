@@ -13,4 +13,4 @@
 
 * Framework établi depuis 2003 (fiabilité à travers le temps)
 * Toujours très populaire (grande communauté)
-* Parfaitement adapté pour créer un API pour notre application
+* Parfaitement adapté pour créer une API pour notre application
