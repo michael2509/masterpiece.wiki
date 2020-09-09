@@ -17,15 +17,15 @@ Et l'animateur pourra regarder ces avis pour pouvoir s'améliorer pour son proch
 
 ## Anglais
 
-ZenAsk is an application intended to improve the interactivity between an animator and the public during an event, such as conferences, meetings etc...
+ZenAsk is a web application made to improve communication and interactivity during a conferences, meetings, between a speaker and his public.
 
-With this application, the public have an interface allowing them to send their questions to the animator, anonymously or not, which is useful for people who want to ask questions, but who doesn't want to be exposed.
+With this application, the public have an interface allowing them to write and send their questions to the speaker, which is useful for people who want to ask questions, but who doesn't want to be exposed.
 
-The animator can consult the questions posted by the public, sorted by relevance, which allows him to only answer to interesting questions.
+The speaker can view the questions posted by the public, sorted by popularity, which allows the speaker to only answer to the most wanted questions.
 
-The application has a poll creation functionality, which the animator can use to create polls, which he can submit to the public.
+The application has a poll creation functionality, which the speaker can use to create polls, which he can submit to the public.
 
-Also, the animator can create quizzes, which he can submit to the public.
+Also, the speaker can create quizzes, useful to involve the public.
 
 Once the conference is over, the public can give a feedback to the animator for the event.
 The animator will be able to view the feedbacks, that allows him to improve for the next event.
