@@ -1,8 +1,8 @@
-# Résumé application ZenAsk
+# Résumé application ISpeak
 
 ## Français
 
-ZenAsk est une application destinée à améliorer l'interactivité entre un animateur et le public durant un évênement, de type conférence, réunions etc...
+ISpeak est une application destinée à améliorer l'interactivité entre un animateur et le public durant un évênement, de type conférence, réunions etc...
 
 Avec cette application, Le public dispose d'une interface leurs permettant d'envoyer leurs questions à l'animateur, de manière anonyme ou pas, ce qui est utile aux participant qui veulent poser des questions, mais qui ne souhaite pas s'exposer.
 
@@ -17,15 +17,15 @@ Et l'animateur pourra regarder ces avis pour pouvoir s'améliorer pour son proch
 
 ## Anglais
 
-ZenAsk is a web application made to improve communication and interactivity during a conferences, meetings, between a speaker and his public.
+ISpeak is a web application made to improve communication and interactivity between speakers and spectators during events like conferences, meetings, etc...
 
-With this application, the public have an interface allowing them to write and send their questions to the speaker, which is useful for people who want to ask questions, but who doesn't want to be exposed.
+With this application, a speaker can create a public room for the event, and inside it, he has access to features like getting question from the spectators, creating real time polls and a quiz maker.
 
-The speaker can view the questions posted by the public, sorted by popularity, which allows the speaker to only answer to the most wanted questions.
+On the other side, during the event, the spectators can send their questions to the speaker, which is useful for people who want to ask questions, but  doesn't want to be exposed in public.
 
-The application has a poll creation functionality, which the speaker can use to create polls, which he can submit to the public.
+The speaker receive all the questions posted by the spectators, sorted by popularity, which allows him to focus only on the most popular questions, and ignore the others.
 
-Also, the speaker can create quizzes, useful to involve the public.
+Next feature is real time polls, a speaker can create a poll which he can propose to the spectactors, and get the result in real time.
+This allows him to get the global opinion of the spectators in front of him.
 
-Once the conference is over, the public can give a feedback to the animator for the event.
-The animator will be able to view the feedbacks, that allows him to improve for the next event.
+And to add more fun to the event, the speaker can create a quiz for the spectactors.
