@@ -18,15 +18,16 @@ Et de son côté le conférencier pourra voir les questions des spectateurs, et 
 
 ## Anglais
 
-ISpeak is a web application made to improve communication and interactivity between speakers and spectators during events like conferences, meetings, etc...
+UChat is a chat application for conferences, designed to facilitate communication between a speaker and his audience.
 
-With this application, a speaker can create a public room for the event, and inside it, he has access to features like getting question from the spectators, creating real time polls and a quiz maker.
+While participating in conferences, you may have observed a problem, which is the lack of communication and feedback between the speaker and the audience.
 
-On the other side, during the event, the spectators can send their questions to the speaker, which is useful for people who want to ask questions, but  doesn't want to be exposed in public.
+Without an application dedicated to communication, the speaker or someone from the staff has to bring a microphone to the spectators who want to ask their questions, which takes time and is not very practical.
 
-The speaker receive all the questions posted by the spectators, sorted by popularity, which allows him to focus only on the most popular questions, and ignore the others.
+Another problem during conferences is for shy or introverted people.
+Because of shyness, these people don't want to ask their questions, because it requires them to speak out loud in front of everyone, which can be very complicated for a shy person.
 
-Next feature is real time polls, a speaker can create a poll which he can propose to the spectactors, and get the result in real time.
-This allows him to get the global opinion of the spectators in front of him.
+Also during a conference, during question and answer sessions, a speaker may be confronted with a large number of irrelevant or off-topic questions, which he  would like to ignore.
 
-And to add more fun to the event, the speaker can create a quiz for the spectactors.
+The goal of the UChat project is to provide an application where the audience will be able to send their messages to the speakers in a simple way, from their smartphone or computer, without having to speak in front of everyone.
+On the other his side, the speaker will be able to see the questions from the audience, and choose the questions he wants to answer and ignore the irrelevant or off-topic questions.
