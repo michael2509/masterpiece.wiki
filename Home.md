@@ -1,19 +1,20 @@
-# Résumé application ISpeak
+# Résumé application UChat
 
 ## Français
 
-ISpeak est une application destinée à améliorer l'interactivité entre un animateur et le public durant un évênement, de type conférence, réunions etc...
+UChat est une application de chat pour les conférences, destiné à faciliter la communication entre un conférencier et ses spectateurs.
 
-Avec cette application, Le public dispose d'une interface leurs permettant d'envoyer leurs questions à l'animateur, de manière anonyme ou pas, ce qui est utile aux participant qui veulent poser des questions, mais qui ne souhaite pas s'exposer.
+En participant à des conférences, vous avez pu observer une problématique, c’est le manque de communication et de retour d’information, entre conférencier et ses spectateurs.
 
-L'animateur peux ensuite consulter les questions du public, trié par pertinence, ce qui lui permettra de répondre uniquement aux questions qui ont vraiment de l'intérêt.
+Sans application dédiée à la communication, le conférencier ou quelqu’un du staff doit amener un micro aux spectateurs qui veulent poser leurs questions, ce qui prend du temps et n’est pas très pratique.
 
-L'application possède une fonctionnalité de création de sondage, que l'animateur pourra utiliser pour soumettre des sondages au public.
+Une autre problématique pendant les conférences est pour les personnes timides ou introverti.
+Par timidité, ces personnes n'osent pas poser leurs questions, car cela leur demande de parler à voix haute devant tout le monde, ce qui peux être très compliqué pour une personne timide.
 
-Egalement, l'animateur pourra créer des quizz, qu'il peux ensuite proposer aux public, 
+Egalement pendant une conférence, durant les sessions de questions / réponses, un conférencier peux être confronté à un grand nombre de questions peu pertinentes ou hors sujet, dont il aimerai bien se passé.
 
-Une fois l'évênement terminé, les personnes du public pourront laisser un avis à l'animateur.
-Et l'animateur pourra regarder ces avis pour pouvoir s'améliorer pour son prochain évênement.
+Le but du projet UChat est de fournir une application sur laquelle les spectateurs pourront envoyer leurs messages aux conférencier de manière simple, depuis leur smartphone ou ordinateur, sans avoir à s'exprimer devant tout le monde.
+Et de son côté le conférencier pourra voir les questions des spectateurs, et choisir les questions auxquelles il voudra répondre et ignorer celles non pertinente ou hors sujet.
 
 ## Anglais
 
